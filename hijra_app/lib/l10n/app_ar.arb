@@ -1,0 +1,11 @@
+{
+  "@@locale": "ar",
+  "appTitle": "الهجرة",
+  "welcomeTitle": "مرحبا بك في الهجرة",
+  "welcomeSubtitle": "رحلتك الإيمانية بسهولة وطمأنينة",
+  "servicesTitle": "خدماتنا",
+  "menuHeader":"القائمة",
+  "menuAccount":"الحساب",
+  "menuSettings":"الإعدادات",
+  "menuLogout":"تسجيل الخروج"
+}

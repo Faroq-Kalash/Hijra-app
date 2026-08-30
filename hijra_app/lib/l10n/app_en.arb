@@ -1,0 +1,11 @@
+{
+  "@@locale": "en",
+  "appTitle": "Al-Hijra",
+  "welcomeTitle": "Welcome to Al-Hijra",
+  "welcomeSubtitle": "Your faith journey, made simple and serene",
+  "servicesTitle": "Our Services",
+  "menuHeader":"Menu",
+  "menuAccount":"Account",
+  "menuSettings":"Settings",
+  "menuLogout":"Logout"
+}

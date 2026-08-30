@@ -1,4 +1,4 @@
-package com.example.hijra_app
+package com.hijra.app
 
 import io.flutter.embedding.android.FlutterActivity
 
