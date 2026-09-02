@@ -5,13 +5,21 @@ import 'package:provider/provider.dart';
 import 'package:hijra_app/state/language_provider.dart';
 import 'package:hijra_app/state/theme_provider.dart';
 import 'package:hijra_app/theme/app_theme.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized(); // Ensure that Flutter bindings are initialized before running the app
+  final prefs = SharedPreferencesAsync(); // Create an instance of SharedPreferencesAsync to manage persistent storage
+  final languageProvider = LanguageProvider(prefs); // Create an instance of LanguageProvider to manage the app's language state
+  final themeProvider = ThemeProvider(
+    prefs,
+  ); // Create an instance of ThemeProvider to manage the app's theme state
+  await Future.wait([themeProvider.load(), languageProvider.load()]); // Load the saved theme and language preferences asynchronously before running the app
   runApp(
     MultiProvider(
       providers: [
-        ChangeNotifierProvider(create: (_) => LanguageProvider()),
-        ChangeNotifierProvider(create: (_) => ThemeProvider()),
+        ChangeNotifierProvider.value(value: languageProvider),
+        ChangeNotifierProvider.value(value: themeProvider),
       ],
       child: const MyApp(),
     ),
