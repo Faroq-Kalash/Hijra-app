@@ -32,4 +32,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get menuLogout => 'Logout';
+
+  @override
+  String get themeSystem => 'System Theme';
+
+  @override
+  String get themeLight => 'Light Theme';
+
+  @override
+  String get themeDark => 'Dark Theme';
 }

@@ -7,5 +7,8 @@
   "menuHeader":"Menu",
   "menuAccount":"Account",
   "menuSettings":"Settings",
-  "menuLogout":"Logout"
+  "menuLogout":"Logout",
+  "themeSystem":"System Theme",
+  "themeLight":"Light Theme",
+  "themeDark":"Dark Theme"
 }

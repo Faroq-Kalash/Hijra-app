@@ -32,4 +32,13 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get menuLogout => 'تسجيل الخروج';
+
+  @override
+  String get themeSystem => 'الوضع النظام';
+
+  @override
+  String get themeLight => 'الوضع الفاتح';
+
+  @override
+  String get themeDark => 'الوضع الداكن';
 }
